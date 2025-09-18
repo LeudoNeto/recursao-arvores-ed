@@ -1,0 +1,18 @@
+Pre-ordem:
+50 30 20 40 70 60 80
+
+In-ordem:
+20 30 40 50 60 70 80
+
+Pos-ordem:
+20 40 30 60 80 70 50
+
+Altura da arvore: 3
+Quantidade de nos: 7
+
+Menor valor: 20
+Maior valor: 80
+Busca por 40: Encontrado
+Busca por 100: Nao encontrado
+
+A arvore eh BST? Sim

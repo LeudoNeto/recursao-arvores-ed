@@ -1,0 +1,6 @@
+Original: recursao
+Invertida: oasrucer
+
+Array: 3 7 -2 10 5
+Máximo: 10
+Soma: 23
